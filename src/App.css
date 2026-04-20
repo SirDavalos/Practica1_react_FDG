@@ -1,5 +1,6 @@
 *{
   --color: #f6f8d9;
+  
 }
 
 .Name {
@@ -7,24 +8,33 @@
   padding: 5vh;
 }
 
-.Container1 {
+.contenedor {
   background-color: #eaeaea;
   display: flex;
   flex-direction: column;
-  align-items: center;
+  justify-content: center;
   height: 100vh;
+  width: 100%;
 }
 
-.Container_Tarjeta {
+.contenedor2 {
+  background-color: #eaeaea;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.tarjeta {
   background-color: var(--color);
   padding: 25px;
   border-radius: 15px;
   width: 300px;
   text-align: left;
+  align-self: center;
   box-shadow: 0px 4px 10px rgba(0,0,0,2);
 }
 
-img {
+.imagen {
   display: flex;
   justify-self: center;
   width: 150px;
@@ -32,4 +42,8 @@ img {
   border-radius: 50%;
   object-fit: cover;
   margin-bottom: 10px;
+}
+
+h1 {
+  color: black;
 }

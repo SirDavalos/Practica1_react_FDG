@@ -25,28 +25,30 @@ function App() {
       nombre: "Jose",
       carrera: "Arquitectura",
       Semestre: "2ºA",
-      Edad: 18,
+      Edad: 17,
       Ciudad: "Zacatecas",
       imagen: "https://randomuser.me/api/portraits/men/22.jpg"
     }
   ];
 
   return (
-    <div className="contenedor">
-
-      {
-        personas.map((persona, index) => (
-          <Tarjeta 
-            key={index}
-            nombre={persona.nombre}
-            carrera={persona.carrera}
-            Semestre={persona.semestre}
-            edad={persona.edad}
-            ciudad={persona.ciudad}
-            imagen={persona.imagen}/>
-        ))
-      }
-    </div>
+      <div className="contenedor">
+        <h1>Hecho por Fernando Davalos Gutierrez</h1>
+        <div className="contenedor2">
+          {
+            personas.map((persona, index) => (
+              <Tarjeta 
+                key={index}
+                nombre={persona.nombre}
+                carrera={persona.carrera}
+                semestre={persona.Semestre}
+                edad={persona.Edad}
+                ciudad={persona.Ciudad}
+                imagen={persona.imagen}/>
+            ))
+          }
+        </div>
+      </div>
   );
 }
 
